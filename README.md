@@ -26,7 +26,7 @@ Gibt man einen Hersteller ein, den es nicht gibt, lehnt die Datenbank den Eintra
 Voraussetzung: Java (JDK) und VS Code mit dem *Extension Pack for Java*.
 
 1. Ordner in VS Code öffnen
-2. `JSnacker.java` öffnen und auf ▶ Run klicken
+2. `JSnacker.java` öffnen und auf Run klicken
 
 Der SQLite-JDBC-Treiber liegt schon in `lib/`.
 Ohne VS Code muss die JAR-Datei selbst in den Classpath.
