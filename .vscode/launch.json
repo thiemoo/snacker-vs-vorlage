@@ -1,0 +1,29 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "JSnacker",
+            "request": "launch",
+            "mainClass": "JSnacker",
+            "projectName": "snacker-vs-vorlage_aefa32c0"
+        },
+        {
+            "type": "java",
+            "name": "JSnacker",
+            "request": "launch",
+            "mainClass": "JSnacker",
+            "projectName": "snacker-vs-vorlage_b0428af",
+            "vmArgs": "--enable-native-access=ALL-UNNAMED"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
